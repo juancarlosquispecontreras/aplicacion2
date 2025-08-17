@@ -1,0 +1,51 @@
+{
+  "name": "SPLIT VOLTAGE",
+  "short_name": "SVOLT",
+  "description": "Organizador de tareas y finanzas con estilo futurista",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0D0D",
+  "theme_color": "#00FFAA",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot-mobile.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "categories": ["productivity", "finance"],
+  "shortcuts": [
+    {
+      "name": "Nueva Tarea",
+      "url": "/#tasks",
+      "description": "Añadir una nueva tarea con temporizador"
+    },
+    {
+      "name": "Registrar Gasto",
+      "url": "/#finance",
+      "description": "Añadir un nuevo registro financiero"
+    }
+  ]
+}
